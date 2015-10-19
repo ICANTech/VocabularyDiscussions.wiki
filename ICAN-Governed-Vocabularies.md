@@ -1,4 +1,4 @@
-[Home](https://github.com/ICANTech/VocabularyDiscussions/wiki/Home) > [ICAN Governed Vocabularies](https://github.com/ICANTech/VocabularyDiscussions/wiki/ICAN-Governed-Vocabularies)
+[Home](https://github.com/ICANTech/VocabularyDiscussions/wiki/Home) > [ICAN Governed Vocabularies](https://github.com/ICANTech/VocabularyDiscussions/wiki/ICAN-Governed-Vocabularies) >
 
 ***
 
