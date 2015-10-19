@@ -1,8 +1,7 @@
 
 
-##2013-06-17##
-
-###@adamml###
+2013-06-17
+@adamml
 
 Dear all
 
@@ -14,9 +13,9 @@ Cheers
 
 Adam
 
-##2013-06-18##
+2013-06-18
 
-###@tchaddad###
+@tchaddad
 
 And Yassine just demo-ed in David's CoastGIS workshop that he has added the full globe Gazetteer to the portal, along with the Wisconsin Coastal Atlas - check it out!
 
@@ -24,15 +23,15 @@ very exciting...
 
 Tanya
 
-##2013-06-18##
+2013-06-18
 
-###Yassine Lassoued###
+Yassine Lassoued
 
 The ontology mappings are incorrect though. So WCA search using ICAN terms does not work currently. Will fix this with Adam.
 
-##2013-06-19##
+2013-06-19
 
-###@adamml###
+@adamml
 
 That's great news - I'll check it out in the portal in a minute.
 
@@ -44,9 +43,9 @@ Cheers
 
 Adam
 
-##2013-06-19##
+2013-06-19
 
-###Simon Claus###
+Simon Claus
 
 Hi guys,
  
@@ -60,9 +59,9 @@ Cheers,
  
 Simon
 
-##2013-06-19##
+2013-06-19
 
-###Roy Lowry###
+Roy Lowry
 
 Dear All,
 
