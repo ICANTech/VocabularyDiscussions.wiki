@@ -1,2 +1,6 @@
-* Hosted on the NERC Vocabulary Server
-    - URI: http://vocab.nerc.ac.uk/collection/A01/current/
+- **Hosted** on the NERC Vocabulary Server
+    - **URI**: http://vocab.nerc.ac.uk/collection/A01/current/
+- **Description**
+    - Terms used at all hierarchical levels in the ICAN global thesaurus for coastal erosion. Terms used to populate drop-down lists in discovery portals.
+- **Created**
+    - 16th August 2011
