@@ -3,3 +3,6 @@
 - [ICAN Governed Vocabularies](https://github.com/ICANTech/VocabularyDiscussions/wiki/ICAN-Governed-Vocabularies)
     - [Coastal Erosion Global Thesaurus](https://github.com/ICANTech/VocabularyDiscussions/wiki/Coastal-Erosion-Global-Thesaurus)
 - [Archived Discussions](https://github.com/ICANTech/VocabularyDiscussions/wiki/Archived-Discussions)
+    - [GCMD v6 Keywords](https://github.com/ICANTech/VocabularyDiscussions/wiki/2014---GCMD-V6-Keywords)
+    - [MarineRegions.org](https://github.com/ICANTech/VocabularyDiscussions/wiki/2012---Launch-of-MarineRegions.org)
+    - [Water Quality Thesaurus](https://github.com/ICANTech/VocabularyDiscussions/wiki/2011---ICAN-Water-Quality-Global-Thesaurus)
