@@ -1,3 +1,7 @@
+[Home](https://github.com/ICANTech/VocabularyDiscussions/wiki/Home) > [Vocabulary Content Governance](https://github.com/ICANTech/VocabularyDiscussions/wiki/Vocabulary-Content-Governance)
+
+***
+
 The ICAN Technical Committee is the content governance body for the controlled vocabularies developed by ICAN.
 
 In practice, this means that requests for new controlled vocabularies to be developed by ICAN, or additional content for existing ICAN-governed controlled vocabularies,  must be approved by the technical Committee.
