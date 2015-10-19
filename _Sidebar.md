@@ -5,4 +5,5 @@
 - [Archived Discussions](https://github.com/ICANTech/VocabularyDiscussions/wiki/Archived-Discussions)
     - [GCMD v6 Keywords](https://github.com/ICANTech/VocabularyDiscussions/wiki/2014---GCMD-V6-Keywords)
     - [MarineRegions.org](https://github.com/ICANTech/VocabularyDiscussions/wiki/2012---Launch-of-MarineRegions.org)
+    - [SeaVoX Gazetteer](https://github.com/ICANTech/VocabularyDiscussions/wiki/2013---SeaVoX-Gazetteer-as-a-SKOS-Concept-Scheme)
     - [Water Quality Thesaurus](https://github.com/ICANTech/VocabularyDiscussions/wiki/2011---ICAN-Water-Quality-Global-Thesaurus)
