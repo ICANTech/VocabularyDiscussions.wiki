@@ -17,4 +17,4 @@
 [1]: https://github.com/ICANTech/VocabularyDiscussions/wiki/2014---GCMD-V6-Keywords
 [2]: https://github.com/ICANTech/VocabularyDiscussions/wiki/2013---SeaVoX-Gazetteer
 [3]: https://github.com/ICANTech/VocabularyDiscussions/wiki/2012---Launch-of-MarineRegions.org
-[4]: water_quality_thesaurus_global.md
+[4]: https://github.com/ICANTech/VocabularyDiscussions/wiki/2011---ICAN-Water-Quality-Global-Thesaurus
