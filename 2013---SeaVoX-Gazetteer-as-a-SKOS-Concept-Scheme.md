@@ -1,4 +1,4 @@
-[Home](https://github.com/ICANTech/VocabularyDiscussions/wiki/Home) > [Archived Discussions](https://github.com/ICANTech/VocabularyDiscussions/wiki/Archived-Discussions) > [2013 - SeaVoX Gazetteer as a SKOS Concept Scheme](https://github.com/ICANTech/VocabularyDiscussions/wiki/2014---GCMD-V6-Keywords)
+[Home](https://github.com/ICANTech/VocabularyDiscussions/wiki/Home) > [Archived Discussions](https://github.com/ICANTech/VocabularyDiscussions/wiki/Archived-Discussions) > [2013 - SeaVoX Gazetteer as a SKOS Concept Scheme](https://github.com/ICANTech/VocabularyDiscussions/wiki/2013---SeaVoX-Gazetteer-as-a-SKOS-Concept-Scheme)
 
 ***
 
