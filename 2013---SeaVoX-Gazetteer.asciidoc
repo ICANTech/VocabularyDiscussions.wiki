@@ -1,6 +1,4 @@
-[Home](https://github.com/ICANTech/VocabularyDiscussions/wiki/Home) > [Archived Discussions](https://github.com/ICANTech/VocabularyDiscussions/wiki/Archived-Discussions) > [2013 - SeaVoX Gazetteer](https://github.com/ICANTech/VocabularyDiscussions/wiki/2013---SeaVoX-Gazetteer)
 
-***
 
 ##2013-06-17##
 
@@ -10,7 +8,7 @@ Dear all
 
 The SeaVoX Gazetteer as mentioned by Yassine and Roy during the Technical Committee meeting is available from the NERC Vocabulary Server at
 
-[http://vocab.nerc.ac.uk/scheme/SVX_GAZTR/](http://vocab.nerc.ac.uk/scheme/SVX_GAZTR/)
+http://vocab.nerc.ac.uk/scheme/SVX_GAZTR/
 
 Cheers
 
@@ -38,7 +36,7 @@ The ontology mappings are incorrect though. So WCA search using ICAN terms does 
 
 That's great news - I'll check it out in the portal in a minute.
 
-Yassine - can you try ingesting [http://vocab.nerc.ac.uk/scheme/WCATHES/](http://vocab.nerc.ac.uk/scheme/WCATHES/) and let me know how you get on?
+Yassine - can you try ingesting http://vocab.nerc.ac.uk/scheme/WCATHES/ and let me know how you get on?
 
 There's currently an issue with displaying some of the schemes, which I'll try and get fixed soon. It's to do with the stylesheet and its response to concepts which use the NAR & BRD to specify equivalence, instead of sameAs.
 
@@ -52,11 +50,11 @@ Adam
 
 Hi guys,
  
-You might want to have a look at marineregions, to include some marine geographic boundaries into the prototype. All resources are available (including the Seavox boundaries) through OGC services at [http://www.marineregions.org/webservices.php](http://www.marineregions.org/webservices.php) We are also in the process of developing soap and rest services on top of the gazetteer to retrieve the names, coordinates and classifications. I believe it would be nice if we could include the Marine Regions into the prototype, which is an intersection of the global seas and the EEZ:
-[http://www.marineregions.org/sources.php#ihoeez](http://www.marineregions.org/sources.php#ihoeez),
-[http://www.marineregions.org/gazetteer.php?p=list&placetype=266](http://www.marineregions.org/gazetteer.php?p=list&placetype=266),
-[http://geo.vliz.be/geoserver/MarineRegions/wms?service=WMS&version=1.1.0&request=GetMap&layers=MarineRegions:eez_iho_union_v2&styles=&bbox=-180.0,-85.4702911376953,180.000015258789,90.0000076293945&width=677&height=330&srs=EPSG:4326&format=application/openlayers](http://geo.vliz.be/geoserver/MarineRegions/wms?service=WMS&version=1.1.0&request=GetMap&layers=MarineRegions:eez_iho_union_v2&styles=&bbox=-180.0,-85.4702911376953,180.000015258789,90.0000076293945&width=677&height=330&srs=EPSG:4326&format=application/openlayers),
-[http://geo.vliz.be/geoserver/MarineRegions/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=MarineRegions:eez_iho_union_v2&maxFeatures=50](http://geo.vliz.be/geoserver/MarineRegions/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=MarineRegions:eez_iho_union_v2&maxFeatures=50)
+You might want to have a look at marineregions, to include some marine geographic boundaries into the prototype. All resources are available (including the Seavox boundaries) through OGC services at http://www.marineregions.org/webservices.php We are also in the process of developing soap and rest services on top of the gazetteer to retrieve the names, coordinates and classifications. I believe it would be nice if we could include the Marine Regions into the prototype, which is an intersection of the global seas and the EEZ:
+http://www.marineregions.org/sources.php#ihoeez
+http://www.marineregions.org/gazetteer.php?p=list&placetype=266
+http://geo.vliz.be/geoserver/MarineRegions/wms?service=WMS&version=1.1.0&request=GetMap&layers=MarineRegions:eez_iho_union_v2&styles=&bbox=-180.0,-85.4702911376953,180.000015258789,90.0000076293945&width=677&height=330&srs=EPSG:4326&format=application/openlayers 
+http://geo.vliz.be/geoserver/MarineRegions/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=MarineRegions:eez_iho_union_v2&maxFeatures=50
  
 Cheers,
  
