@@ -1,5 +1,5 @@
 - [Home](https://github.com/ICANTech/VocabularyDiscussions/wiki/Home)
 - [Content Governance](https://github.com/ICANTech/VocabularyDiscussions/wiki/Vocabulary-Content-Governance)
-- [ICAN Governed Vocabularies]()
+- [ICAN Governed Vocabularies](https://github.com/ICANTech/VocabularyDiscussions/wiki/ICAN-Governed-Vocabularies)
     - [Coastal Erosion Global Thesaurus](https://github.com/ICANTech/VocabularyDiscussions/wiki/Coastal-Erosion-Global-Thesaurus)
 - [Archived Discussions](https://github.com/ICANTech/VocabularyDiscussions/wiki/Archived-Discussions)
